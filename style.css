@@ -1,0 +1,45 @@
+/* Üldine stiil */
+body {
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(135deg, #aab1d1 0%, #452d5e 100%);
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px 0;
+}
+
+/* Kaardi stiil */
+.card {
+  background: white;
+  border: none;
+}
+
+.card-header {
+  background: linear-gradient(135deg, #4a90e2, #357ab7);
+}
+
+/* Vormi väljad */
+.form-control:focus, .form-select:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 5px rgba(74, 144, 226, 0.3);
+}
+
+/* Nupud */
+.btn-primary {
+  background-color: #26ca34;
+  border-color: #4a90e2;
+  padding: 10px 25px;
+}
+
+.btn-primary:hover {
+  background-color: #357ab7;
+  border-color: #357ab7;
+}
+
+.btn-secondary {
+  background-color: #6c757d;
+  border-color: #6c757d;
+}
+
+.btn-secondary:hover {
+  background-color: #5a6268;
+}
